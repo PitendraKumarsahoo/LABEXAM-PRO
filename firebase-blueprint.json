@@ -1,0 +1,423 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private student profile and preparation summary stored per authenticated user.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 200
+        },
+        "targetExam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "stateName": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "streakDays": {
+          "type": "integer"
+        },
+        "lastActiveDate": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "seenQuestionIds": {
+          "type": "array"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "email", "createdAt", "updatedAt"]
+    },
+    "TestAttempt": {
+      "title": "TestAttempt",
+      "description": "A submitted mock test or topic practice attempt owned by a student.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "examId": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "mode": {
+          "type": "string",
+          "enum": ["full_mock", "subject_practice", "topic_practice", "pyq_test", "daily_20", "wrong_retry", "bookmark_retry"]
+        },
+        "totalQuestions": {
+          "type": "integer"
+        },
+        "attemptedCount": {
+          "type": "integer"
+        },
+        "correctCount": {
+          "type": "integer"
+        },
+        "wrongCount": {
+          "type": "integer"
+        },
+        "unansweredCount": {
+          "type": "integer"
+        },
+        "score": {
+          "type": "number"
+        },
+        "maxScore": {
+          "type": "number"
+        },
+        "negativeMarks": {
+          "type": "number"
+        },
+        "accuracy": {
+          "type": "number"
+        },
+        "timeSpentSec": {
+          "type": "integer"
+        },
+        "questionIds": {
+          "type": "array"
+        },
+        "answers": {
+          "type": "object"
+        },
+        "subjectStats": {
+          "type": "object"
+        },
+        "weakestSubject": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "strongestSubject": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "userId",
+        "examId",
+        "title",
+        "mode",
+        "totalQuestions",
+        "correctCount",
+        "wrongCount",
+        "unansweredCount",
+        "score",
+        "maxScore",
+        "accuracy",
+        "timeSpentSec",
+        "createdAt"
+      ]
+    },
+    "BookmarkItem": {
+      "title": "BookmarkItem",
+      "description": "Bookmarked question and personal study note saved by a student.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "questionId": {
+          "type": "string",
+          "maxLength": 100,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "subjectId": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "topic": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "questionId", "subjectId", "createdAt", "updatedAt"]
+    },
+    "MistakeRecord": {
+      "title": "MistakeRecord",
+      "description": "Entry in a student's Wrong Answer Notebook tracking incorrect attempts and mastery.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "questionId": {
+          "type": "string",
+          "maxLength": 100,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "subjectId": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "topic": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "wrongCount": {
+          "type": "integer"
+        },
+        "lastSelectedIndex": {
+          "type": "integer"
+        },
+        "mastered": {
+          "type": "boolean"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "questionId", "subjectId", "wrongCount", "mastered", "updatedAt"]
+    },
+    "ManagedQuestion": {
+      "title": "ManagedQuestion",
+      "description": "Admin-authored or imported previous-year / practice DMLT question stored in Firestore.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 100,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "subjectId": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "topic": {
+          "type": "string",
+          "maxLength": 140
+        },
+        "syllabusRef": {
+          "type": "string",
+          "maxLength": 180
+        },
+        "questionText": {
+          "type": "string",
+          "maxLength": 1200
+        },
+        "options": {
+          "type": "array"
+        },
+        "correctIndex": {
+          "type": "integer"
+        },
+        "explanation": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "distractorNotes": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "examTip": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "difficulty": {
+          "type": "string",
+          "enum": ["Beginner", "Easy", "Moderate", "Exam Level", "Advanced"]
+        },
+        "category": {
+          "type": "string",
+          "enum": ["verified_pyq", "practice_exam_level", "frequently_tested", "practical_viva", "image_based"]
+        },
+        "verificationStatus": {
+          "type": "string",
+          "enum": [
+            "Official Paper Verified",
+            "Official Answer Key Verified",
+            "Reconstructed PYQ — Verified Concept",
+            "Original Practice Question",
+            "Frequently Tested Concept",
+            "Pending Admin Review"
+          ]
+        },
+        "approvalState": {
+          "type": "string",
+          "enum": ["approved", "pending", "rejected"]
+        },
+        "examAuthority": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "recruitmentPost": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "examYear": {
+          "type": "integer"
+        },
+        "examDate": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "originalQuestionNo": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "sourceReference": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "sourceUrl": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "createdBy": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "subjectId",
+        "topic",
+        "questionText",
+        "options",
+        "correctIndex",
+        "explanation",
+        "difficulty",
+        "category",
+        "verificationStatus",
+        "approvalState",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "QuestionFlag": {
+      "title": "QuestionFlag",
+      "description": "Student report flagging a question for answer key or wording review by administrators.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "questionId": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "status": {
+          "type": "string",
+          "enum": ["open", "reviewed", "resolved"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "questionId", "reason", "status", "createdAt"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized administrator registry document keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 200
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private student profile, target exam, study streak, and seen question history."
+    },
+    "/users/{userId}/attempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/TestAttempt" },
+      "description": "Student's submitted mock test and topic practice attempts."
+    },
+    "/users/{userId}/bookmarks/{questionId}": {
+      "schema": { "$ref": "#/entities/BookmarkItem" },
+      "description": "Student's bookmarked questions and personal revision notes."
+    },
+    "/users/{userId}/mistakes/{questionId}": {
+      "schema": { "$ref": "#/entities/MistakeRecord" },
+      "description": "Student's Wrong Answer Notebook records."
+    },
+    "/questions/{questionId}": {
+      "schema": { "$ref": "#/entities/ManagedQuestion" },
+      "description": "Admin-managed verified previous-year and practice DMLT questions."
+    },
+    "/questionFlags/{flagId}": {
+      "schema": { "$ref": "#/entities/QuestionFlag" },
+      "description": "Student-reported flags requesting answer or explanation verification."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Administrator registry for RBAC authorization."
+    }
+  }
+}

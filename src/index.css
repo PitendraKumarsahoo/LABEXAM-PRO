@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* LABEXAM PRO Premium Colorful Medical Education Palette */
+  --color-navy-primary: #142B49;
+  --color-navy-deep: #0B1930;
+  --color-medical-teal: #087F8C;
+  --color-medical-teal-dark: #066570;
+  --color-emerald-brand: #16845D;
+  --color-royal-blue: #4169D8;
+  --color-warm-amber: #E5A83B;
+  --color-coral-brand: #E77960;
+  --color-ice-blue: #EAF1FA;
+  --color-soft-mint: #E6F4ED;
+  --color-soft-lavender: #EEEAF9;
+  --color-warm-ivory: #F5F1E9;
+  --color-canvas-light: #F2F5F9;
+  --color-ink-primary: #142B49;
+  --color-ink-body: #1E334D;
+  --color-ink-secondary: #4D627A;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.62;
+    color: #142B49;
+    background-color: #F2F5F9;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overflow-x: hidden;
+    max-width: 100vw;
+    background-color: #F2F5F9;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #4169D8;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Subtle architectural grid overlay for deep navy hero & exam banners */
+.lab-hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Subtle diagonal laboratory dot matrix for light colored bands */
+.lab-soft-dots {
+  background-image: radial-gradient(rgba(20, 43, 73, 0.07) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Gentle compositor-only page entrance transition */
+@keyframes labPageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-enter {
+  animation: labPageFadeIn 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Refined scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #E8EFF7;
+}
+::-webkit-scrollbar-thumb {
+  background: #B4C5D8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7C94B0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

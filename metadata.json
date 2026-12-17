@@ -1,0 +1,8 @@
+{
+  "name": "LABEXAM PRO",
+  "description": "India's mobile-first DMLT government exam preparation platform for OSSSC, AIIMS CRE, DSSSB, ICMR, ESIC, and State Laboratory Technician recruitment tests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,1316 @@
+# **DMLT Government Job Mock Test Platform — Research & Product Plan**
+
+My recommendation is to build a dedicated **DMLT Government Exam Preparation Platform**, not a general quiz website.
+
+The platform should help Medical Laboratory Technology / DMLT students prepare for government recruitment examinations across India, with special attention to Odisha OSSSC, AIIMS CRE, DSSSB and other government hospital recruitment examinations.
+
+The most important feature is your requirement:
+
+**Real previous-year questions with the examination year clearly mentioned, separate topic-wise tests, full-length mock examinations, detailed explanations and a personalized weakness report.**
+
+I researched official recruitment documents, examination patterns and existing preparation platforms. There is one important point we must get right: different government recruitment boards use different exam patterns. We should not create one fake universal exam pattern.
+
+## **1. Research findings: What your platform should combine**
+
+[How Edtech Startup Testbook Turned India’s Love For Govt Jobs Into Profit](https://images.openai.com/static-rsc-4/1co8vy-xeDe7s2NaaTOGqvr0sl0A65dn5bF9EbdIrbV7QHUq4jgX1mHqYwUvK-64rbmfSVarKxWTAah16wkS_LZZTb6XvwYBbPtjy3FZcv0IXLGB879JwiQcnpjg5tiG1G7PUBR2zSvlW6aWR6BWAC0WaVLikPIYz4zynbNyQ6c?purpose=inline)
+
+**Testbook**
+
+Useful features: full mock tests, previous papers, sectional tests, performance analysis and timed examinations.
+
+[Official website](https://testbook.com/?utm_source=chatgpt.com)
+
+[Adda247 APK Download for Android - Latest Version](https://images.openai.com/static-rsc-4/onHNSHzl2sAvJDPZhEgrugfXCbvrG2b7D6-OkqMVCmvI3BXYeQA-obuvxm-ZFZYXNezYOLvxEsD3Bed0bjr71nprO8Ab7TbuOQk2bmfBrKjPqFOAIMg2vKpRjNbjSnD9eDbKYABOV6FHKhCALqTlZjTq9xJBf-3twma0kD7zZOI?purpose=inline)
+
+**Adda247**
+
+Useful features: exam-specific preparation, practice questions, topic-wise tests and explanations.
+
+[Official website](https://www.adda247.com/?utm_source=chatgpt.com)
+
+[Oliveboard Exam Prep App - Apps on Indus Appstore](https://images.openai.com/static-rsc-4/8jvf03m_iKd4zk4s-4wAvTj9WQZhaC2dqSTR-30ay8mghpZaIVxq8tYU7Ds549Ya3ixoi8LGCbD7q0c9WaybQdY8e46Te7yjEUDe6wETDJlf6PhNw1LIDx76srxjV7l4TPFgCYWnb5REJzSFv-1kWP2CkkH5kFc2NO2ZKbef79k?purpose=inline)
+
+**Oliveboard**
+
+Useful features: exam simulations, timed tests, solutions and detailed performance reports.
+
+[Official website](https://www.oliveboard.in/?utm_source=chatgpt.com)
+
+[Exam Simulator - Practice for ASCP, AMT, and AAB Exams - LabCE](https://images.openai.com/static-rsc-4/xMr364cfsE9JivjFh7UWQSAbruKusLufzqvYON5HlKVZ3na7jandgUkd0pLRscvJVczBwh3RegVb67PkxScfCNz05cs8ldjJwbW5RxQI5ocyn9fcB9mgwhwaIA9j6joNrxNmVkDcimYlHfPxkUwkmRCa2T1lNYf7R7DKSowuhGY?purpose=inline)
+
+**DMLT-specific preparation resources**
+
+The platform should go beyond generic government exam preparation and concentrate on hematology, clinical pathology, microbiology, biochemistry, blood banking, parasitology and practical laboratory skills.
+
+[OSSSC previous paper resource](https://learnwithanil.in/osssc-lab-technician/?utm_source=chatgpt.com)
+
+## **2. Important official exam research**
+
+These are particularly useful because they provide real recruitment patterns rather than assumptions.
+
+| Examination                          | Verified information                          |
+| ------------------------------------ | --------------------------------------------- |
+| OSSSC Laboratory Technician 2021     | 100 questions, 100 marks, 2 hours             |
+| AIIMS CRE 2023 Laboratory Technician | 80 questions, 80 marks, 90 minutes            |
+| DSSSB Laboratory Technician          | Separate examination scheme depending on post |
+| ICMR Technician recruitment          | Includes DMLT-related subject knowledge       |
+
+**OSSSC 2021 official pattern:**
+
+- DMLT subject knowledge: 60 questions.
+- Practical skills: 25 questions.
+- Arithmetic: 10 questions.
+- English: 5 questions.
+- Negative marking: 0.25 for an incorrect answer.
+
+Source: [OSSSC official recruitment advertisement](https://www.osssc.gov.in/Docs/Laboratory-Technician_detail_advertisement.PDF?utm_source=chatgpt.com).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.osssc.gov.in\&sz=32)
+
+OSSSC+1
+
+
+
+**AIIMS CRE 2023 official pattern:**
+
+- General section: 40 questions.
+- Domain-specific section: 40 questions.
+- Total: 80 questions.
+- Total duration: 90 minutes.
+- No negative marking in that particular examination scheme.
+
+Source: [AIIMS official examination scheme](https://docs.aiimsexams.ac.in/CRE_AIIMS_Data/88.pdf?utm_source=chatgpt.com).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://docs.aiimsexams.ac.in\&sz=32)
+
+AIIMS Exams
+
+
+
+**Previous-year question source:** OSSSC published official answer-key information for its Laboratory Technician examination held in 2022. The actual paper and answer key should be checked against available official records before being published as verified questions.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.osssc.gov.in\&sz=32)
+
+OSSSC
+
+
+
+Important: A previous-year paper must never be labelled as an official AIIMS, OSSSC or DSSSB paper just because a coaching website has published similar questions.
+
+## **3. Subjects and question-bank structure**
+
+Your question bank should cover the complete DMLT syllabus, not just a few repeated topics.
+
+## **DMLT complete subject library**
+
+01
+
+**Hematology**
+
+Blood cells, CBC, ESR, hemoglobin, coagulation, anemia, leukemia, blood film.
+
+02
+
+**Clinical Pathology**
+
+Urine examination, stool examination, CSF, body fluids and routine investigations.
+
+03
+
+**Medical Microbiology**
+
+Bacteriology, virology, mycology, culture, staining and sterilization.
+
+04
+
+**Clinical Biochemistry**
+
+LFT, KFT, glucose, enzymes, electrolytes, lipids and biochemical techniques.
+
+05
+
+**Immunology & Serology**
+
+Antigens, antibodies, ELISA, agglutination, Widal, VDRL and diagnostic tests.
+
+06
+
+**Blood Banking & Transfusion**
+
+ABO, Rh, crossmatching, compatibility, blood components and transfusion reactions.
+
+07
+
+**Parasitology**
+
+Malaria, intestinal parasites, protozoa, helminths and laboratory identification.
+
+08
+
+**Histopathology & Cytology**
+
+Tissue processing, fixation, embedding, staining and cytological techniques.
+
+09
+
+**Anatomy & Physiology**
+
+Organ systems, blood circulation, respiratory, renal and digestive systems.
+
+10
+
+**Laboratory Instruments & Safety**
+
+Microscopy, centrifuges, autoclaves, calibration, biosafety, waste disposal and QC.
+
+11
+
+**Practical Laboratory Skills**
+
+Specimen collection, anticoagulants, pipetting, slide preparation, sample handling.
+
+12
+
+**General Sections**
+
+General awareness, reasoning, arithmetic, English and basic computer knowledge.
+
+These subjects should be mapped to the official syllabus of each recruitment board. Do not assume every exam tests all 12 subjects or gives them equal weight.
+
+## **4. Most important: Previous-year question authenticity**
+
+I want your platform to have three completely separate question types.
+
+**A. Verified Previous-Year Questions**
+
+Highest priority
+
+Questions taken from authentic, identifiable examination papers.
+
+Verified PYQ
+
+OSSSC · 2021
+
+**Question:** Which anticoagulant is commonly used for complete blood count (CBC)?
+
+A. Sodium citrate
+
+B. EDTA
+
+C. Heparin
+
+D. Sodium fluoride
+
+Illustrative question format only — not claiming this is an exact OSSSC 2021 question.
+
+Every verified question must show the board, post, examination year, shift/set where known, source document, page/question number and answer-key verification status.
+
+**B. Exam-Level Practice Questions**
+
+Original practice
+
+New questions created from the actual DMLT syllabus and examination difficulty. Never label these as previous-year questions.
+
+**C. Frequently Tested Concepts**
+
+Trend-based
+
+Questions based on topics recurring across verified papers. Clearly label them as topic trends, not guaranteed future questions.
+
+This distinction is essential. A question that is commonly asked is not automatically a previous-year question.
+
+# **5. Complete premium website-building prompt**
+
+Main development prompt · Copy everything
+
+This is one complete prompt, not multiple development prompts. It includes research references, authentic question requirements, mobile-first design, examination management, database, free access and future monetization.
+
+# PROJECT: LABEXAM PRO — India's DMLT Government Exam Preparation Platform
+
+Act as a senior EdTech product architect, medical laboratory technology subject expert, government examination researcher, full-stack engineer and premium UI/UX designer.
+
+Build a complete, production-ready, mobile-first web application exclusively for DMLT / Medical Laboratory Technology students preparing for government Laboratory Technician, Medical Lab Technician, Medical Technologist and related recruitment examinations across India.
+
+PRODUCT NAME: LABEXAM PRO
+
+TAGLINE: Prepare Smarter. Practice Better. Crack Your Government Exam.
+
+This must be a genuine examination preparation platform, not a simple quiz application, not a demo website and not a generic AI-generated dashboard.
+
+The platform must contain:
+
+1. Verified previous-year government examination questions.
+2. Full-length examination mock tests.
+3. Subject-wise mock tests.
+4. Topic-wise mock tests.
+5. Difficulty-based practice.
+6. Detailed answers and explanations.
+7. Personalized performance analysis.
+8. Downloadable PDF question papers and solutions.
+9. Government examination information and syllabus mapping.
+
+IMPORTANT: All features must work with a real database. Do not use fabricated previous-year questions, fake student results, fake examination records or hardcoded mock statistics.
+
+# 1. RESEARCH AND EXAMINATION COVERAGE
+
+Research government recruitment examinations for DMLT-qualified candidates across India.
+
+Build the examination directory around these recruitment authorities and institutions:
+
+- OSSSC — Odisha Sub-ordinate Staff Selection Commission.
+- AIIMS CRE — All India Institute of Medical Sciences Common Recruitment Examination.
+- DSSSB — Delhi Subordinate Services Selection Board.
+- ESIC — Employees' State Insurance Corporation.
+- ICMR — Indian Council of Medical Research.
+- JIPMER — Jawaharlal Institute of Postgraduate Medical Education and Research.
+- PGIMER — Postgraduate Institute of Medical Education and Research.
+- RRB — relevant laboratory-related railway recruitment posts.
+- State Health Departments.
+- State Staff Selection Commissions.
+- Government Medical Colleges.
+- Government Hospitals.
+- NHM — National Health Mission recruitment where applicable.
+- Other central and state government laboratory recruitment authorities.
+
+Include relevant job titles:
+
+- Laboratory Technician.
+- Medical Laboratory Technician.
+- Junior Medical Laboratory Technologist.
+- Medical Laboratory Technologist.
+- Technical Assistant (Laboratory).
+- Laboratory Assistant.
+- Senior Laboratory Technician.
+- Other equivalent laboratory posts.
+
+Do not assume every listed recruitment accepts DMLT. Verify eligibility, qualification, registration requirements, experience, age limits and post-specific requirements from the relevant notification.
+
+Create a dedicated examination directory with:
+
+- Examination authority.
+- Post name.
+- State or central government.
+- Eligibility.
+- Required qualification.
+- Exam pattern.
+- Number of questions.
+- Maximum marks.
+- Duration.
+- Negative marking.
+- Subject distribution.
+- Official syllabus.
+- Previous examination papers.
+- Official notification link.
+- Last verified date.
+
+Never invent exam patterns or eligibility requirements.
+
+Every examination must have its own configuration because different authorities use different patterns.
+
+# 2. AUTHENTIC PREVIOUS-YEAR QUESTION BANK
+
+THIS IS THE MOST IMPORTANT FEATURE.
+
+Create a dedicated Previous Year Questions section.
+
+Users must be able to select:
+
+- Examination authority.
+- Recruitment post.
+- Examination year.
+- Subject.
+- Topic.
+- Question difficulty.
+- Paper/set/shift where available.
+
+Display questions from authentic, identifiable previous-year papers.
+
+Each previous-year question must contain:
+
+- Original question text.
+- Four answer options where the original paper has four options.
+- Correct answer.
+- Detailed explanation.
+- Examination authority.
+- Recruitment post.
+- Exact examination year.
+- Exam date, if verified.
+- Shift or paper set, if known.
+- Original question number, if known.
+- Source PDF or official document URL.
+- Page number.
+- Answer-key source.
+- Verification status.
+
+Example metadata presentation:
+
+[VERIFIED PREVIOUS YEAR QUESTION]
+
+OSSSC Laboratory Technician | 2021
+
+Original examination date: 06 February 2022
+
+Question No: Actual source question number.
+
+Subject: Hematology
+
+Topic: Blood Coagulation
+
+Source: Original paper / verified source record.
+
+Do not confuse recruitment advertisement year with actual examination year. Display both when relevant.
+
+### Strict authenticity rules
+
+Never invent a question and label it as an official previous-year question.
+
+Never assume that an answer from a coaching website is an official answer key.
+
+Use these labels:
+
+- Official Paper Verified.
+- Official Answer Key Verified.
+- Question Verified, Answer Under Review.
+- Secondary Source, Not Officially Verified.
+- Original Practice Question.
+- Reconstructed Question — Original Paper Unavailable.
+
+If an exact original paper is unavailable, do not manufacture the original paper. Add only independently sourced and verified questions.
+
+Create a question import system where an administrator can upload publicly accessible examination PDFs, extract text using OCR, manually correct errors, verify options, add explanations and approve questions before publication.
+
+Maintain source attribution and rights information. Do not reproduce protected or paywalled papers without permission.
+
+# 3. COMPLETE DMLT SUBJECT LIBRARY
+
+Create a comprehensive subject and topic hierarchy.
+
+SUBJECT 1: HEMATOLOGY
+
+- Introduction to hematology.
+- Blood composition.
+- RBC, WBC and platelets.
+- Hemoglobin estimation.
+- Total RBC count.
+- Total WBC count.
+- Differential leukocyte count.
+- Platelet count.
+- ESR.
+- PCV and hematocrit.
+- Peripheral blood smear.
+- Anemia.
+- Leukemia.
+- Blood coagulation.
+- Bleeding time and clotting time.
+- Prothrombin time.
+- APTT.
+- Reticulocyte count.
+- Hematological disorders.
+
+SUBJECT 2: CLINICAL PATHOLOGY
+
+- Routine urine examination.
+- Physical examination of urine.
+- Chemical examination.
+- Microscopic examination.
+- Stool examination.
+- CSF examination.
+- Sputum examination.
+- Semen analysis.
+- Body fluid examination.
+- Occult blood testing.
+- Urinary casts and crystals.
+
+SUBJECT 3: MEDICAL MICROBIOLOGY
+
+- Introduction to microbiology.
+- Bacterial morphology.
+- Gram staining.
+- Ziehl-Neelsen staining.
+- Culture media.
+- Bacterial culture.
+- Sterilization.
+- Disinfection.
+- Antibiotic sensitivity testing.
+- Common pathogenic bacteria.
+- Virology.
+- Mycology.
+- Infection control.
+- Microbiological specimen collection.
+
+SUBJECT 4: CLINICAL BIOCHEMISTRY
+
+- Introduction to biochemistry.
+- Carbohydrates.
+- Proteins.
+- Lipids.
+- Blood glucose.
+- Liver function tests.
+- Kidney function tests.
+- Urea and creatinine.
+- Bilirubin.
+- Serum electrolytes.
+- Enzymes.
+- Lipid profile.
+- Acid-base balance.
+- Colorimetry.
+- Spectrophotometry.
+- Quality control.
+
+SUBJECT 5: IMMUNOLOGY AND SEROLOGY
+
+- Antigens and antibodies.
+- Antigen-antibody reactions.
+- Agglutination.
+- Precipitation.
+- ELISA.
+- VDRL.
+- Widal test.
+- CRP.
+- Rheumatoid factor.
+- HIV testing principles.
+- Hepatitis markers.
+- Immunological techniques.
+
+SUBJECT 6: BLOOD BANKING AND TRANSFUSION MEDICINE
+
+- ABO blood grouping.
+- Rh blood grouping.
+- Blood group compatibility.
+- Crossmatching.
+- Donor screening.
+- Blood collection.
+- Blood components.
+- Blood storage.
+- Transfusion reactions.
+- Coombs test.
+- Blood bank equipment.
+
+SUBJECT 7: PARASITOLOGY
+
+- Introduction to parasitology.
+- Malaria parasites.
+- Plasmodium species.
+- Entamoeba histolytica.
+- Giardia.
+- Ascaris.
+- Hookworm.
+- Taenia.
+- Filariasis.
+- Stool parasite identification.
+- Blood parasite identification.
+
+SUBJECT 8: HISTOPATHOLOGY AND CYTOLOGY
+
+- Tissue fixation.
+- Processing.
+- Embedding.
+- Microtomy.
+- Section preparation.
+- H&E staining.
+- Special stains.
+- Cytology.
+- Pap smear.
+- Biopsy processing.
+
+SUBJECT 9: ANATOMY AND PHYSIOLOGY
+
+- Cell biology.
+- Tissues.
+- Blood circulation.
+- Cardiovascular system.
+- Respiratory system.
+- Digestive system.
+- Urinary system.
+- Nervous system.
+- Endocrine system.
+- Reproductive system.
+
+SUBJECT 10: LABORATORY INSTRUMENTS AND SAFETY
+
+- Compound microscope.
+- Centrifuge.
+- Autoclave.
+- Incubator.
+- Hot air oven.
+- Colorimeter.
+- Spectrophotometer.
+- Micropipettes.
+- Laboratory glassware.
+- Calibration.
+- Quality assurance.
+- Biosafety.
+- Biomedical waste management.
+- Laboratory accidents and precautions.
+
+SUBJECT 11: PRACTICAL LABORATORY SKILLS
+
+- Blood sample collection.
+- Venipuncture principles.
+- Anticoagulants.
+- Specimen handling.
+- Sample transportation.
+- Slide preparation.
+- Staining techniques.
+- Pipetting.
+- Reagent preparation.
+- Dilution calculations.
+- Laboratory calculations.
+- Quality control procedures.
+
+SUBJECT 12: GENERAL COMPETITIVE EXAMINATION
+
+- General knowledge.
+- Current affairs.
+- General science.
+- Arithmetic.
+- Reasoning.
+- English grammar.
+- Vocabulary.
+- Basic computer knowledge.
+- Relevant regional language sections where prescribed.
+
+Map every topic to the relevant examination syllabus. Never force irrelevant topics into an examination.
+
+# 4. FULL-LENGTH MOCK TESTS
+
+Create a dedicated Full Mock Tests section.
+
+Users should see examination-specific tests such as:
+
+- OSSSC Laboratory Technician Mock Test.
+- AIIMS CRE Laboratory Technician Mock Test.
+- DSSSB Laboratory Technician Mock Test.
+- ICMR Laboratory Technician Mock Test.
+- State Medical Laboratory Technician Mock Tests.
+- General DMLT Government Recruitment Mock Tests.
+
+Every mock test must follow the actual verified examination blueprint.
+
+Example: OSSSC Laboratory Technician 2021 pattern:
+
+- DMLT subjects: 60 questions.
+- Practical skills: 25 questions.
+- Arithmetic: 10 questions.
+- English: 5 questions.
+- Total: 100 questions.
+- Duration: 120 minutes.
+- Negative marking: 0.25 for an incorrect answer.
+
+Clearly identify this as the 2021 examination pattern. Do not automatically apply it to a newer recruitment cycle without checking its notification.
+
+Create configurable test templates for different recruitment boards.
+
+Each test should include:
+
+- Randomized questions from the approved question bank.
+- Examination-level difficulty.
+- Proper subject distribution.
+- Correct marking scheme.
+- Correct time limit.
+- Negative marking where applicable.
+- Questions with four options.
+- A realistic examination interface.
+
+Do not generate the same set repeatedly.
+
+Use a question selection algorithm that:
+
+- Randomizes questions.
+- Avoids immediate repetition.
+- Maintains the correct subject distribution.
+- Maintains difficulty distribution.
+- Avoids duplicate questions within a test.
+- Prevents users from seeing questions they have already completed too frequently.
+- Uses unseen questions first when sufficient questions exist.
+
+Do not create fake full-length papers when the question bank is insufficient. Show the actual available question count and label incomplete practice tests honestly.
+
+# 5. SUBJECT-WISE AND TOPIC-WISE MOCK TESTS
+
+Build a powerful practice center.
+
+Users can select a subject and then a specific topic.
+
+Example:
+
+Hematology\
+→ Blood Grouping\
+→ 20 Questions\
+→ 20 Minutes\
+→ Medium Difficulty.
+
+Provide test sizes:
+
+- 10 questions.
+- 20 questions.
+- 30 questions.
+- 50 questions.
+- Custom question count.
+
+Provide difficulty:
+
+- Beginner.
+- Easy.
+- Moderate.
+- Difficult.
+- Advanced.
+- Government Examination Level.
+
+Allow practice using:
+
+- Previous-year questions only.
+- Original practice questions only.
+- Mixed question sets.
+- Unattempted questions.
+- Incorrectly answered questions.
+- Bookmarked questions.
+
+Show the exact question source label throughout.
+
+# 6. EXAMINATION EXPERIENCE
+
+Create a realistic computer-based examination interface.
+
+Before starting, show:
+
+- Examination name.
+- Total questions.
+- Duration.
+- Total marks.
+- Negative marking.
+- Instructions.
+- Subject distribution.
+
+During the test show:
+
+- Question number.
+- Question text.
+- Four answer options.
+- Countdown timer.
+- Answered questions.
+- Unanswered questions.
+- Marked for review.
+- Not visited.
+- Previous and Next navigation.
+- Clear response button.
+- Question palette.
+
+Use these question states:
+
+- Answered.
+- Not Answered.
+- Not Visited.
+- Marked for Review.
+- Answered and Marked for Review.
+
+Include a confirmation before final submission.
+
+Prevent accidental submission and protect answers against browser refresh or temporary disconnection.
+
+Make the interface fully mobile-friendly, including touch-friendly question navigation and large answer buttons.
+
+Do not reveal correct answers during an active examination.
+
+# 7. DETAILED RESULTS AND EXPLANATIONS
+
+This feature must be exceptionally good.
+
+Immediately after submission, display:
+
+- Total score.
+- Maximum marks.
+- Correct answers.
+- Incorrect answers.
+- Unanswered questions.
+- Accuracy percentage.
+- Time taken.
+- Average time per question.
+- Subject-wise performance.
+- Topic-wise performance.
+- Negative marks.
+- Final rank only when genuine leaderboard data exists.
+
+Below the score, display a complete question-by-question analysis.
+
+For EVERY question show:
+
+Original question.
+
+All four options.
+
+User's selected answer.
+
+Correct answer.
+
+Answer status:
+
+- Correct.
+- Incorrect.
+- Unanswered.
+
+Detailed explanation:
+
+- Why the correct option is correct.
+- Why the other options are incorrect when educationally useful.
+- Important concept.
+- Easy explanation in simple English.
+- Exam preparation tip.
+- Related topic.
+
+For previous-year questions also show the examination name and exact year.
+
+Add buttons:
+
+- Retry Incorrect Questions.
+- Practice This Topic.
+- Download Result PDF.
+- Download Answer Key PDF.
+- Review All Questions.
+- Start Another Mock Test.
+
+Do not show an explanation generated without checking the scientific accuracy of the answer. Use reviewed explanations and an approval process.
+
+# 8. PERSONALIZED WEAK TOPIC ANALYSIS
+
+Create an intelligent student performance analysis system.
+
+After every test, calculate performance by subject and topic.
+
+Example:
+
+Hematology: 42%\
+Clinical Biochemistry: 78%\
+Microbiology: 65%\
+Blood Banking: 38%\
+Clinical Pathology: 82%
+
+Identify:
+
+- Strongest subject.
+- Weakest subject.
+- Weakest individual topic.
+- Most frequently incorrect concepts.
+- Topics requiring revision.
+- Time-management problems.
+- Accuracy problems.
+- Improvement compared with previous attempts.
+
+Create personalized recommendations.
+
+Example:
+
+"Blood Banking is currently your weakest subject. You answered 8 out of 20 questions incorrectly. Focus on ABO compatibility, Rh grouping and crossmatching."
+
+Then provide direct actions:
+
+- Practice 20 Blood Banking questions.
+- Review incorrect answers.
+- Attempt a Blood Banking topic test.
+- Retake the subject mock after revision.
+
+Recommendations must come from actual student performance, not generic random messages.
+
+Show a study improvement plan with daily targets.
+
+# 9. QUESTION BOOKMARKS AND PERSONAL REVISION
+
+Implement:
+
+- Bookmark a question.
+- Save a question for later.
+- Add personal notes.
+- View saved questions.
+- Practice bookmarked questions.
+- Retry wrong questions.
+- View previous attempts.
+- Track questions mastered.
+
+Maintain separate collections for:
+
+- Incorrect answers.
+- Unanswered questions.
+- Difficult questions.
+- Important previous-year questions.
+- Bookmarked questions.
+
+Allow filtering by subject, topic, exam and year.
+
+# 10. PDF DOWNLOAD SYSTEM
+
+This is essential.
+
+Provide downloadable PDFs for:
+
+1. Previous-year question papers.
+2. Full mock question papers.
+3. Answer keys.
+4. Detailed solutions.
+5. Individual subject tests.
+6. Topic-wise question sets.
+7. Completed test reports.
+8. Incorrect-question revision sheets.
+9. Personalized weak-topic reports.
+
+Create professional A4 PDF layouts.
+
+Every PDF should contain:
+
+- LABEXAM PRO branding.
+- Examination name.
+- Subject.
+- Year, when applicable.
+- Question numbers.
+- Clear options.
+- Source attribution.
+- Correct answer.
+- Detailed explanation where selected.
+
+Never label generated practice questions as original government examination papers.
+
+Allow users to download their own test results without requiring a paid subscription during the initial release.
+
+# 11. GOVERNMENT JOB AND EXAMINATION INFORMATION
+
+Create a Government Jobs section.
+
+Show relevant DMLT government vacancies with:
+
+- Organization.
+- Job title.
+- State.
+- Qualification.
+- Required registration.
+- Age criteria.
+- Application start date.
+- Application closing date.
+- Exam date.
+- Official notification.
+- Application link.
+- Vacancy status.
+- Last verified date.
+
+Use official recruitment sources wherever possible.
+
+Do not invent vacancies or advertise expired recruitment as active.
+
+Clearly distinguish permanent government posts, contractual NHM positions, apprenticeships and temporary appointments.
+
+Allow filtering by:
+
+- All India.
+- Odisha.
+- Other states.
+- Central government.
+- State government.
+- Qualification.
+- Recruitment status.
+
+If no reliable current vacancy data is available, show official recruitment portal links instead of fabricated listings.
+
+# 12. PREMIUM HOME PAGE AND USER DASHBOARD
+
+Create a premium landing page.
+
+Headline:
+
+"Your Journey to a Government Laboratory Technician Job Starts Here."
+
+Subheading:
+
+"Practice real previous-year questions, attempt examination-level mock tests and discover exactly where you need to improve."
+
+Main buttons:
+
+- Start Free Mock Test.
+- Explore Previous Papers.
+- Practice by Subject.
+
+Homepage sections:
+
+- Featured government examinations.
+- Previous-year question papers.
+- Full-length mock tests.
+- Subject-wise practice.
+- Most practiced topics.
+- New question bank additions.
+- How the platform works.
+- Mobile-first learning benefits.
+
+Student dashboard:
+
+- Tests attempted.
+- Average score.
+- Highest score.
+- Accuracy.
+- Questions practiced.
+- Current streak.
+- Strongest subject.
+- Weakest subject.
+- Recent examination attempts.
+- Recommended next test.
+
+For new users, display a clean onboarding experience and genuine empty states.
+
+# 13. ADMINISTRATOR PANEL — VERY IMPORTANT
+
+Build a proper secure admin panel.
+
+The administrator must be able to:
+
+- Add examinations.
+- Edit exam patterns.
+- Add subjects and topics.
+- Create mock tests.
+- Upload previous-year PDFs.
+- Import questions from CSV or structured files.
+- Extract questions from uploaded documents for manual review.
+- Edit question wording.
+- Add four options.
+- Set the correct answer.
+- Add explanations.
+- Attach exact source references.
+- Enter examination year and question number.
+- Mark verification status.
+- Approve or reject questions.
+- Publish or unpublish question sets.
+- Review flagged questions.
+- Track question usage.
+- Manage users.
+- Manage announcements.
+- Manage examination information.
+
+Create a mandatory question verification workflow.
+
+A question cannot be labelled Verified PYQ until its original source and relevant answer evidence have been reviewed and approved.
+
+Provide question duplication detection based on normalized question text and similarity checks.
+
+Maintain a revision history for corrections to answers and explanations.
+
+# 14. DATABASE AND BACKEND
+
+Preferred technology:
+
+Frontend:
+
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Reusable UI components.
+- Responsive architecture.
+
+Backend:
+
+- Supabase.
+- PostgreSQL.
+- Supabase Authentication.
+- Supabase Storage.
+- Row Level Security.
+
+Suggested database tables:
+
+- profiles
+- exam_authorities
+- examinations
+- recruitment_posts
+- exam_patterns
+- exam_subject_weights
+- subjects
+- topics
+- questions
+- question_options
+- question_sources
+- question_verifications
+- mock_tests
+- mock_test_questions
+- test_attempts
+- attempt_answers
+- bookmarks
+- personal_notes
+- achievements
+- study_recommendations
+- job_notifications
+- admin_audit_logs
+
+Include:
+
+- Proper foreign keys.
+- Database indexes.
+- Data validation.
+- Secure authentication.
+- Role-based authorization.
+- Admin-only question management.
+- User-specific attempt records.
+- Reliable result calculations.
+
+Do not expose service-role credentials in frontend code.
+
+Do not allow users to change their own marks or official answer keys.
+
+Use server-side validation for submissions and scores.
+
+# 15. FREE ACCESS AND FUTURE MONETIZATION
+
+IMPORTANT: For the initial launch, everything must be FREE.
+
+Do not add payment gateways now.
+
+Do not add subscription restrictions.
+
+Do not create locked mock tests or premium-only question sections.
+
+Allow users to access:
+
+- All available mock tests.
+- Previous-year questions.
+- Subject-wise tests.
+- Topic-wise tests.
+- Detailed explanations.
+- Result analytics.
+- PDF downloads.
+
+However, architect the application so future monetization can be added easily.
+
+Prepare subscription-ready database structures and access-control architecture, but keep all current features accessible to every user.
+
+Do not interrupt the free learning experience with unnecessary advertisements or payment popups.
+
+# 16. MOBILE-FIRST UI/UX — HIGHEST DESIGN PRIORITY
+
+The majority of DMLT students may use smartphones rather than laptops.
+
+Design mobile first, then scale up to desktop.
+
+I do not want a desktop website squeezed into a mobile screen.
+
+Design direction:
+
+Premium medical education meets a professional government examination platform.
+
+Visual identity:
+
+- Deep navy.
+- Clean white and soft grey.
+- Rich teal.
+- Emerald green.
+- Controlled amber and coral accents.
+- Strong typography.
+- Clear visual hierarchy.
+- Beautiful subject illustrations.
+- Carefully selected icons.
+- Professional charts.
+- Comfortable spacing.
+
+Avoid:
+
+- Generic AI-generated dashboard templates.
+- Excessive purple-blue gradients.
+- Repetitive cards on every page.
+- Tiny typography.
+- Overloaded screens.
+- Excessive rounded boxes.
+- Generic landing-page templates.
+- Unnecessary animations.
+- Fake charts and placeholder content.
+
+Use a distinctive visual identity.
+
+Mobile requirements:
+
+- Minimum comfortable body text size around 16px.
+- Large question text, preferably 18px or larger.
+- Large touch-friendly answer choices.
+- Clearly visible countdown timer.
+- Fixed or easily accessible test navigation.
+- Easy scrolling.
+- Readable explanations.
+- Download buttons that work on mobile.
+- Responsive charts.
+- Bottom navigation for major mobile sections where appropriate.
+
+Use a consistent professional typography system such as Inter or Manrope.
+
+Make the test-taking screen especially clean, distraction-free and readable.
+
+Do not make important content small just to fit more information on the screen.
+
+# 17. IMPORTANT FUNCTIONALITY REQUIREMENTS
+
+This must be a real working product.
+
+Every button must work.
+
+Every test must use actual database questions.
+
+Every score must be calculated correctly.
+
+Every previous-year question must have a traceable source.
+
+Every explanation must be available after submission.
+
+Every PDF must contain the correct test content.
+
+Every user must have independent saved progress.
+
+Do not:
+
+- Use fake historical examination records.
+- Use random fabricated previous-year questions.
+- Repeat identical questions across every test.
+- Invent official answer keys.
+- Display unverified questions as verified.
+- Hardcode student statistics.
+- Show fake leaderboards.
+- Generate false government vacancies.
+- Create nonfunctional navigation.
+- Claim a database is connected when it is not.
+
+Use genuine content and meaningful empty states.
+
+If the available verified question bank contains only 50 questions, display that fact rather than pretending to have 5,000.
+
+# 18. DEVELOPMENT AND QUALITY PRIORITIES
+
+Build the application in this order:
+
+1. Premium design system and responsive navigation.
+2. Database architecture and secure authentication.
+3. Examination directory and exam pattern configuration.
+4. DMLT subjects and topic hierarchy.
+5. Previous-year question import and verification.
+6. Topic-wise and subject-wise practice.
+7. Full-length examination engine.
+8. Automatic scoring and negative marking.
+9. Detailed answer explanations.
+10. Personalized weak-topic analysis.
+11. PDF generation.
+12. Admin panel.
+13. Job information.
+14. Final security and mobile testing.
+
+Test the application on actual mobile-sized screens.
+
+Test that:
+
+- A question does not repeat within a single mock test.
+- Different test attempts receive properly randomized question sets.
+- Previous-year metadata remains attached to every question.
+- Negative marking is calculated according to the selected exam.
+- Incorrect answers show the correct explanation.
+- PDF downloads contain the actual submitted questions.
+- Refreshing the browser does not accidentally lose an active test.
+- User performance updates correctly after submission.
+- Empty accounts do not show fabricated results.
+
+# 19. OFFICIAL RESEARCH REFERENCES
+
+Use these as starting points for authentic examination research.
+
+OSSSC official website:\
+[https://www.osssc.gov.in/](https://www.osssc.gov.in/)
+
+OSSSC Laboratory Technician 2021 official advertisement and examination scheme:\
+[https://www.osssc.gov.in/Docs/Laboratory-Technician_detail_advertisement.PDF](https://www.osssc.gov.in/Docs/Laboratory-Technician_detail_advertisement.PDF)
+
+OSSSC 2021 answer-key notice:\
+[https://www.osssc.gov.in/Docs/IIE-07-2022-10-AK-LT-09-02-2022.PDF](https://www.osssc.gov.in/Docs/IIE-07-2022-10-AK-LT-09-02-2022.PDF)
+
+AIIMS official examination website:\
+[https://www.aiimsexams.ac.in/](https://www.aiimsexams.ac.in/)
+
+AIIMS CRE 2023 Laboratory Technician examination scheme:\
+[https://docs.aiimsexams.ac.in/CRE_AIIMS_Data/88.pdf](https://docs.aiimsexams.ac.in/CRE_AIIMS_Data/88.pdf)
+
+AIIMS recruitment portal:\
+[https://rrp.aiimsexams.ac.in/](https://rrp.aiimsexams.ac.in/)
+
+DSSSB official website:\
+[https://dsssb.delhi.gov.in/](https://dsssb.delhi.gov.in/)
+
+DSSSB examination advertisement:\
+[https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt.\_no.\_06-2024_1.pdf](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt._no._06-2024_1.pdf)
+
+ICMR official website:\
+[https://www.icmr.gov.in/](https://www.icmr.gov.in/)
+
+ICMR recruitment reference:\
+[https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1742559353_advt_english.pdf](https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1742559353_advt_english.pdf)
+
+Reference for OSSSC previous-paper practice:\
+[https://learnwithanil.in/osssc-lab-technician/](https://learnwithanil.in/osssc-lab-technician/)
+
+These links are research starting points, not proof that every question on a third-party site is authentic. Verify the original question papers and answer keys before importing them.
+
+# FINAL PRODUCT REQUIREMENT
+
+Build LABEXAM PRO as a complete, trustworthy, premium-quality DMLT government examination preparation platform.
+
+The biggest priority is content authenticity and student improvement.
+
+A student should be able to open the website on a mobile phone, select OSSSC or AIIMS, attempt a genuine exam-level mock test, understand every wrong answer, download the paper and discover exactly which DMLT subject needs more practice.
+
+Make this a serious educational product that DMLT students can genuinely depend on for government examination preparation.
+
+Do not stop at creating attractive pages. Build and connect the real application functionality.
+
+# **6. Features I particularly recommend adding**
+
+These can make your platform more useful than a basic question-bank website.
+
+[Что такое анализ крови — Статья врача клиники Лайф в Краснодаре](https://images.openai.com/static-rsc-4/dPBSz0M4jeNN0X29SkYvKEGJuKyzLIb_RIgbtqWl8ud0NR7ysycvEJPVgTBnIDucCgx_i2UB9g00j6UFp8Bgfl4ulSLxqdVr4Nf4WG8Qaf4RJOARfNc01VXMb13MgXj62erfeCojd56DQs2Y5ngooqr999FVLHG2haKo6MwQopI?purpose=inline)
+
+**1. Wrong Answer Notebook**
+
+Automatically save every incorrectly answered question. Students can revise only their mistakes instead of repeating the entire paper.
+
+[Sikarin Hospital (EN)](https://images.openai.com/static-rsc-4/QvKP6WmNZxSssXHp-ob5o5n3mQFxIMHhfzcFcwad4wZ1f_dBBWNN5zryADIQp40E7_d0vO57itubEAwFfAAEVTyI6pxrVeLRQcX2CSmG4NxMtptHUBRTUSF2DH7ZW3YoTUc3mO1zXcziXTWaiB9oy1GJcdVIH-7B0xuCvlkttD8?purpose=inline)
+
+**2. Practical Viva MCQs**
+
+Special questions about microscope parts, laboratory instruments, reagents, specimen collection, staining and practical procedures.
+
+[Close up, Hands testing Blood group called Protocaol of ABO Blood grouping or testing, Adding Antisera to the blood drops on glass slide.](https://images.openai.com/static-rsc-4/gyKji3v8JCejOVUB9Lo7pb59WFiL9B7WfSAJLqoHlqqgGKylFA8KT1x70gtHG9x49WRsbDhyHlBkpyFGRpeCD810waKikPEqoctSezMPfgPmlpiacgzSW2EcZmioLAuhf_UOYD2tqQxvAyZHsv_bWvoHMgUzP_JZhqH5hqxI_9_yn5s0m0FjZXUpAFVr7k8s?purpose=inline)
+
+**3. Image-Based Questions**
+
+Identify blood cells, parasites, crystals, microorganisms, tissue slides and laboratory equipment using properly sourced educational images.
+
+[Ciencias Naturales | Universidad de Costa Rica - Sede de Occidente](https://images.openai.com/static-rsc-4/_VJ55vbW6y_IfYdTdvUp_TYOU1c_jJjsSakvEsyqJT-EEG5yUOJsJt1uSb4IV21u1JVVAcwlHHv91owJoCMu1i-pxPCitPL76gp8_k3pp9FnWRr8HNnf-D2xNIxIOXYKLLHowN64ZfpupwcHBBMFsuu84F06VnJPHuAB1ZRjypU?purpose=inline)
+
+**4. Daily 20 Questions**
+
+A daily challenge generated from the student's weaker topics, with a genuine streak and improvement history.
+
+[TNPSC Exam Prep - KalviApp - APK Download for Android | Aptoide](https://images.openai.com/static-rsc-4/kuRlLovb58VuGPs54cOI8yyusrGbC2FxFwGGfYTjN_75Qh9E7hyudpeidye6HZM7JPwTSOpi11UrTJahZTFne0gbXT_u9cvAQqnBAk837UCWzIWshKDNSrXCZQdzOBe4yvgpWnUhxttbzK678CeS0t81iwyGW9QTESXmsGbzWY0?purpose=inline)
+
+**5. Exam Readiness Score**
+
+Estimate preparation readiness using completed mock scores, subject coverage and consistency. Clearly label it an estimate, not a prediction of selection.
+
+# **7. One important reality about Google AI Studio**
+
+Important before building
+
+Google AI Studio can build the application structure and help generate questions, but you should not trust it to independently produce authentic historical papers.
+
+I recommend this content policy:
+
+| Question type           | Where it comes from                   |
+| ----------------------- | ------------------------------------- |
+| Verified PYQ            | Original exam paper + verified source |
+| Practice MCQ            | Newly authored, expert-reviewed       |
+| Mock question           | Approved question bank                |
+| Repeated-topic question | Verified exam trend analysis          |
+
+For example, the OSSSC official answer-key notice establishes that the 2021 examination was held in February 2022, and the official recruitment advertisement establishes its examination scheme. Those records should be the foundation for the Odisha section.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.osssc.gov.in\&sz=32)
+
+OSSSC+1
+
+
+
+**My strongest recommendation:** Start by building a thoroughly verified OSSSC Laboratory Technician previous-paper collection, then expand to AIIMS CRE and other recruitment boards. A smaller question bank with authentic questions, correct answers and excellent explanations is much more valuable than 10,000 AI-generated questions pretending to be previous-year questions.
+
+Useful official starting points: [OSSSC](https://www.osssc.gov.in/?utm_source=chatgpt.com) · [AIIMS](https://www.aiimsexams.ac.in/?utm_source=chatgpt.com) · [DSSSB](https://dsssb.delhi.gov.in/?utm_source=chatgpt.com).
